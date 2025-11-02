@@ -1,0 +1,49 @@
+/**
+ * Theme Name:  Qadama
+ * Author:      Ibrahim
+
+ */
+
+
+
+
+
+ .favorite__count {
+   position: absolute ;
+   top: -20px;
+   right: 0;
+   color: black;
+ }
+ .header__favorite {
+   position: relative;
+}
+.header__favorite.active {
+   background-color: var(--orange-color);
+}
+.card__favorite {
+   font-size: 10px;
+}
+
+.search-input {
+   position: absolute;
+   top: 50px;
+   display: none;
+}
+.header__search {
+   position: relative;
+}
+.result {
+   position: absolute;
+   top: 100px;
+   left: -500px;
+   width: 500px;
+   background-color: #fff;
+}
+
+.search-input.active {
+   display: flex;
+}
+
+.header__li.page_item {
+   
+}
